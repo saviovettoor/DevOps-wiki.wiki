@@ -6,7 +6,7 @@ unzip <downloaded_sonar_zip> -d /opt/
 ```
 
 ### Setup MySQL database for Sonar
-* Refer [Install-and-Setup-MySQL-5.6-on-CentOS](URL) for MySQL installation and Setup
+* Refer [Install-and-Setup-MySQL-5.6-on-CentOS](https://github.com/saviovettoor/sonarqube/wiki/Install-and-Setup-MySQL-5.6-on-CentOS#install-mysql-community-server) for MySQL installation and Setup
 * Login as root use and run below queries
 ```
 ]# mysql -u root -p
