@@ -25,7 +25,7 @@ root      3102  0.0  0.0 112640   976 pts/0    R+   04:06   0:00 grep --color=au
 [mysqld]
 max_allowed_packet = 500M
 
-IF YOUR ARE SEEING THE BELOW ERROR THEN THE UPDATE max_allowed_packet in  /etc/my.cnf
+IF YOUR ARE SEEING THE BELOW ERROR WHEN TRYING PUBLISH REPORT IN SONARQUBE THEN THE UPDATE max_allowed_packet in  /etc/my.cnf
 04:13:57.939 DEBUG: Upload report
 04:14:11.533 DEBUG: POST 500 sonarserverurl/api/ce/submit?projectKey=Somename&projectName=Somename | time=13580ms
 04:14:11.540 INFO: ------------------------------------------------------------------------
