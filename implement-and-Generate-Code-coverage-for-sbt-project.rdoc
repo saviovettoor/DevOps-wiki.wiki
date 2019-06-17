@@ -1,8 +1,9 @@
 === Configuration
 * Add plugin to your project Plugins.sbt file
+```
   //code coverage report generation
   addSbtPlugin("com.github.sbt" % "sbt-jacoco" % "3.0.3")
- 
+```
 *  Configure report format in your main Build.sbt
 ```
    //Add the below line in common settings so that its available to all sub-projects
