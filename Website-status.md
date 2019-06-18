@@ -1,3 +1,4 @@
+```
 #!/bin/bash
 url=$1
 status_code=`curl -Is $url | head -n 1 | awk {'print $2'}`
@@ -8,3 +9,4 @@ elif [ $status_code == 301 ]; then
 else
   echo "Website is not reachable"
 fi
+```
