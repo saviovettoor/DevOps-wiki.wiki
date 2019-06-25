@@ -2,7 +2,7 @@
 ```
 mkdir /opt/ssl
 sudo yum install openssl
-openssl req -newkey rsa:4096 -nodes -sha256 -keyout /opt/ssl/dockerrepo.key -x509 -days 365 -out /opt/ssl/dockerrepo.crt -subj CN=mydomain.com
+ req -newkey rsa:4096 -nodes -sha256 -keyout /opt/ssl/myapp.example.com.key -x509 -days 365 -out /opt/ssl/myapp.example.com.crt -subj /CN=myapp.example.com
 ```
 * <b>req -x509:</b> This specifies that we want to use X.509 certificate signing request (CSR) management.<br>
 * <b>-newkey rsa:4096:</b> This specifies that we want to generate a new certificate and a new key at the same time.The rsa:4096 portion tells it to make an RSA key that is 4096 bits long.<br>
