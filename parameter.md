@@ -14,25 +14,23 @@ pipeline {
     }
 
     stages {
-		stage("Boolean") {
-			when {
-				expression { return booleanFlag ==~ /(?i)(Y|YES|T|TRUE|ON|RUN)/ }
-			}
-            steps {
-                echo "flag: ${params.booleanFlag}"
-            }
+	stage("Boolean") {
+		when {
+			expression { return booleanFlag ==~ /(?i)(Y|YES|T|TRUE|ON|RUN)/ }
+		}
+		steps {
+			echo "flag: ${params.booleanFlag}"
+            	}
         }
-		stage("Other") {
+	stage("Other") {
             steps {
                 echo "flag: ${params.choiceFlag}"
-				echo "flag: ${params.FILE}"
-				echo "flag: ${params.BIOGRAPHY}"
-				echo "flag: ${params.PASSWORD}"
-				echo "flag: ${params.PERSON}"
-				
+		echo "flag: ${params.FILE}"
+		echo "flag: ${params.BIOGRAPHY}"
+		echo "flag: ${params.PASSWORD}"
+		echo "flag: ${params.PERSON}"		
             }
-		}
+	}
     }
 }
-
 ```
