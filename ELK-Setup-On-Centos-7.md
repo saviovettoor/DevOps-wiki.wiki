@@ -118,6 +118,32 @@ systemctl start logstash
 systemctl enable logstash
 ```
 #### Installing and Configuring Filebeat
-The Elastic Stack uses several lightweight data shippers called Beats to collect data from various sources and transport them to Logstash or Elasticsearch. We are going to configure filebeat here. Fielbeat is the only part of the infrastructure that needs to be installed on a client server.
+The Elastic Stack uses several lightweight data shippers called Beats to collect data from various sources and transport them to Logstash or Elasticsearch. We are going to configure filebeat here. Fielbeat is the only part of the infrastructure that needs to be installed on a client server.<br>
+Adding repo:
 ```
+cat <<EOF | sudo tee /etc/yum.repos.d/elasticsearch.repo
+[elasticsearch-7.x]
+name=Elasticsearch repository for 7.x packages
+baseurl=https://artifacts.elastic.co/packages/7.x/yum
+gpgcheck=1
+gpgkey=https://artifacts.elastic.co/GPG-KEY-elasticsearch
+enabled=1
+autorefresh=1
+type=rpm-md
+EOF
+```
+Install filebeat
+```
+yum install filebeat
+```
+Next, configure Filebeat to connect to Logstash. Here, we will modify the example configuration file that comes with Filebeat.
+```
+vi /etc/filebeat/filebeat.yml
+
+```
+
+Starting and Enable filebeat
+```
+systemctl start filebeat
+systemctl enable filebeat
 ```
