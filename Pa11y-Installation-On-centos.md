@@ -7,6 +7,10 @@ Untar the file
 ```
 sudo tar --strip-components 1 -xzvf node-v* -C /usr/local
 ```
+Make sure $PATH
+```
+PATH=$PATH:$HOME/bin:$HOME/.local/bin/:/usr/local/bin/
+```
 Checking node version
 ```
 ]# node --version
